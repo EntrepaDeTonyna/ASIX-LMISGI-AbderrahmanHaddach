@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Comprovar edat</title>
+</head>
+<body>
+
+    <h1>Comprovació d'edat</h1>
+
+    <script>
+        let edat = prompt("Introdueix la teva edat en anys");
+
+        if (edat >= 18) {
+            alert("accés permès");
+        } else {
+            alert("accés prohibit");
+        }
+    </script>
+
+</body>
+</html>
