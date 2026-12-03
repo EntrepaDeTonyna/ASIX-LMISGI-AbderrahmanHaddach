@@ -1,0 +1,18 @@
+let mesos = [
+    "gener",
+    "febrer",
+    "març",
+    "abril",
+    "maig",
+    "juny",
+    "juliol",
+    "agost",
+    "setembre",
+    "octubre",
+    "novembre",
+    "desembre"
+];
+
+let numero = Number(prompt("Introdueix un número de mes (1-12)"));
+
+alert(mesos[numero - 1]);
